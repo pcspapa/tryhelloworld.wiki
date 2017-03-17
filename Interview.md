@@ -73,5 +73,5 @@ JVM 힙 영역에 존재하는 객체를 한 줄로 늘어선 바이트의 형�
         * accept : T ->
     * Predicate 
         * test : T -> boolean
-    * Supplier
+    * Supplier : Lazy evaluation
         * get : -> T
