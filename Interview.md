@@ -64,3 +64,14 @@ Object Oriented Programming 객체지향프로그래밍이고, 객체 기반의 
 12. 객체의 직렬화(Serialization)란?
 
 JVM 힙 영역에 존재하는 객체를 한 줄로 늘어선 바이트의 형태로 만드는 것을 객체의 직렬화라고 하고, 객체의 형태로 복원하는 작업을 역직렬화라고 한다.
+
+13. Java 8
+    * Function
+        * apply : T -> R
+        * identity :  T -> T
+    * Consumer
+        * accept : T ->
+    * Predicate 
+        * test : T -> boolean
+    * Supplier
+        * get : -> T
