@@ -10,5 +10,7 @@
     * 시스템 필드(system fields)와 
     * 사용자 정의 필드(custom fields)으로 구분
 
-
+* 프로젝트 사용자 인터페이스
+  * 프로젝트 브라우저(project browser)
+  * 프로젝트 관리(project administration)
   
