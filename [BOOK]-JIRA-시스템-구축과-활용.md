@@ -7,7 +7,8 @@
     * 이슈의 종류가 다양할 수 있다.
     * 이슈에는 이슈에 대한 값들을 담을 수 잇는 여러 필드가 포함돼 있다.
   * 필드
-    시스템 필드(system fields)와 사용자 정의 필드(custom fields) 구분
+    * 시스템 필드(system fields)와 
+    * 사용자 정의 필드(custom fields)으로 구분
 
 
   
